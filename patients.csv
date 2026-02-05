@@ -1,0 +1,4 @@
+patient_id, age, gender, insurance_type
+P001, 45, Male, Private
+P002, 62, Female, Government
+P003, 30, Male, Private

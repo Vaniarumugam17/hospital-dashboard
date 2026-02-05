@@ -1,0 +1,4 @@
+patient_id, department, admission_date, discharge_date, is_emergency
+P001, Cardiology, 2025-01-01, 2025-01-05, yes
+P002, Orthopedics, 2025-01-02, 2025-01-06, No
+P003,  Neuro, 2025-01-03, 2025-01-04, Yes

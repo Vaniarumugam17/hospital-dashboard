@@ -1,0 +1,3 @@
+doctor_id, department, available_hours, booked_hours
+D001,Cardiology, 8, 6
+D002, Neuro, 10, 9
